@@ -3,7 +3,7 @@ import subprocess
 from transformers import pipeline
 import whisper
 
-whisper_model = whisper.load_model("base")
+whisper_model = whisper.load_model("tiny")
 
 sentiment_model = pipeline(
     "sentiment-analysis",
