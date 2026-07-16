@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>SpeechSense AI</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}"
+  >
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <div class="ai-orbits" aria-hidden="true">
+    <div class="ai-avatar avatar-one">◉</div>
+    <div class="ai-avatar avatar-two">✦</div>
+    <div class="ai-avatar avatar-three">⌁</div>
+  </div>
+
+  <nav>
+    <div class="brand">
+      <span class="brand-icon">◈</span>
+      <b>SpeechSense AI</b>
+    </div>
+
+    <span class="nav-description">
+      AI-powered speech transcription and sentiment intelligence
+    </span>
+
+    <div class="model-info">
+      <button id="model-info-btn" class="info-btn" type="button">i</button>
+
+      <div id="model-details" class="model-details">
+        <strong>AI Engine</strong>
+        <span>Whisper Base — speech transcription</span>
+        <span>DistilBERT — sentiment analysis</span>
+        <span>Browser SpeechSynthesis — voice preview</span>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">MULTIMODAL AI COMMUNICATION WORKSPACE</p>
+
+      <h1>
+        Turn speech into
+        <em>actionable intelligence.</em>
+      </h1>
+
+      <p>
+        Analyze speech, understand written sentiment, and create voice previews
+        through one research-ready AI workspace.
+      </p>
+    </section>
+
+    <section class="workspace-bar">
+      <div>
+        <span>Workspace</span>
+
+        <select id="mode">
+          <option value="speech">Speech Analysis</option>
+          <option value="text">Text Analysis</option>
+          <option value="voice">Voice Studio</option>
+        </select>
+      </div>
+
+      <p id="mode-description">
+        Upload audio or record directly from your microphone.
+      </p>
+    </section>
+
+    <section class="grid">
+      <aside class="card input-card">
+
+        <div id="speech-panel" class="mode-panel active">
+          <h2>Analyze audio</h2>
+
+          <p>Upload a file or record directly from your microphone.</p>
+
+          <input id="file" type="file" accept="audio/*">
+
+          <label for="file">⌁ Choose audio file</label>
+
+          <button id="record" type="button">🎙 Start recording</button>
+
+          <div id="file-details"></div>
+
+          <small id="status">
+            Supported: WAV, MP3, M4A, OGG, WEBM · max 25 MB
+          </small>
+
+          <button class="primary" id="analyze" type="button">
+            Analyze speech →
+          </button>
+        </div>
+
+        <div id="text-panel" class="mode-panel">
+          <h2>Analyze text</h2>
+
+          <p>
+            Paste an interview response, review, feedback message, or script.
+          </p>
+
+          <textarea
+            id="text-input"
+            placeholder="Type or paste text here..."
+          ></textarea>
+
+          <small id="text-status">
+            Sentiment analysis is performed sentence by sentence.
+          </small>
+
+          <button class="primary" id="analyze-text" type="button">
+            Analyze text →
+          </button>
+        </div>
+
+        <div id="voice-panel" class="mode-panel">
+          <h2>Voice studio</h2>
+
+          <p>
+            Create a browser-based spoken preview from your written text.
+          </p>
+
+          <textarea
+            id="voice-text"
+            placeholder="Write text for the voice preview..."
+          ></textarea>
+
+          <label class="select-label" for="voice-select">Voice</label>
+          <select id="voice-select"></select>
+
+          <label class="select-label" for="voice-rate">Speaking rate</label>
+          <select id="voice-rate">
+            <option value="0.8">Slow</option>
+            <option value="1" selected>Normal</option>
+            <option value="1.2">Fast</option>
+          </select>
+
+          <small id="voice-status">
+            Voice availability depends on your browser and operating system.
+          </small>
+
+          <button class="primary" id="speak" type="button">
+            ▶ Generate voice preview
+          </button>
+
+          <button id="stop-speaking" type="button">
+            ■ Stop preview
+          </button>
+        </div>
+
+      </aside>
+
+      <section class="card results" id="results">
+        <div class="empty">
+          Select a workspace and begin your AI analysis.
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <strong>SpeechSense AI</strong>
+      <span>
+        Multimodal speech and text intelligence for research and learning.
+      </span>
+    </div>
+
+    <p>
+      Designed and developed by <strong>Ryan-TECHster</strong> · AI Developer Portfolio
+    </p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
