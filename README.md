@@ -255,7 +255,7 @@ http://127.0.0.1:7860
 
 ## 👨‍💻 Developer
 
-**Iruka**
+**RYAN-Techster1TOP**
 
 Final Year B.Tech Computer Science Engineering Student
 
@@ -267,10 +267,7 @@ Interested in
 - Natural Language Processing
 
 LinkedIn:
-(Add your LinkedIn)
-
-GitHub:
-(Add your GitHub)
+www.linkedin.com/in/aryan-upadhyay-techsterop1
 
 ---
 
